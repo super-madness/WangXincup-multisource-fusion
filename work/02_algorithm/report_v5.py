@@ -64,9 +64,10 @@ def main():
       ('状态准确率',previous['target_state']['accuracy'],holdout['state']['accuracy']),
       ('状态宏 F1',previous['target_state']['macro_f1'],holdout['state']['macro_f1']),
       ('状态 1 精确率',previous['target_state']['per_label']['1']['precision'],holdout['state']['per_label']['1']['precision']),
-      ('状态 1 召回率',previous['target_state']['per_label']['1']['recall'],holdout['state']['per_label']['1']['recall'])]
+      ('状态 1 召回率',previous['target_state']['per_label']['1']['recall'],holdout['state']['per_label']['1']['recall']),
+      ('状态 2 召回率',previous['target_state']['per_label']['2']['recall'],holdout['state']['per_label']['2']['recall'])]
     for name,a,b in mappings: lines.append(f'| {name} | {pct(a)} | {pct(b)} | {(b-a)*100:+.2f} |')
-    lines+=['','## 完整训练与正式产物','',
+    lines+=['','新版更强调状态 1 检出。历史复核中的总体准确率及状态 2 召回下降，不能把宏 F1 上涨理解为全面优于旧版。未根据这个结果再次改参；官方评分权重未知，因此不保证 A 榜涨分。','','## 完整训练与正式产物','',
       f"- 读取完整 P1A A 类训练集：**{training['context_rows']:,}** 条，全部时间段参与状态上下文构建；最终分类器分层拟合 **{training['estimator_fit_rows']:,}** 条。没有 40 秒周期截断采样。",
       '- B 类轨迹不用于监督拟合类别或状态分类器；在每次验证、预测时由同批次 B 文件提供几何匹配候选。',
       '- 最终模型包含原历史验证段，用于正式测试预测；不能再拿它在原历史验证段上的分数当泛化成绩。',
