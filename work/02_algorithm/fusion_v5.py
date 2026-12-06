@@ -109,3 +109,53 @@ def assign_waveform_tracks(descriptions, class_strength=2.):
     for c in leftovers:
         groups['unlinked_' + c['label']].append(c)
     return dict(sorted(groups.items()))
+
+
+def assign_coherent(descriptions):
+    """Joint track assignment with a shared predicted class across platforms."""
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    from scipy.sparse import lil_matrix
+    from fusion_v4 import overlaps
+    edges, utilities = [], []
+    for i, c in enumerate(descriptions):
+        for choice in c['candidates']:
+            if choice['support'] < .55 or choice['support_windows'] < 3:
+                continue
+            gain = choice['support'] * np.exp(-choice['median_error_deg'] / 2.) - .35
+            if gain > 0:
+                edges.append((i,choice['track_id']))
+                utilities.append(gain*np.sqrt(len(c['rows'])))
+    groups=defaultdict(list)
+    chosen=set()
+    if edges:
+        classes=sorted({c['label'] for c in descriptions})
+        tracks=sorted({t for _,t in edges})
+        track_class={(t,c):len(edges)+j for j,(t,c) in enumerate((t,c) for t in tracks for c in classes)}
+        constraints=[]
+        by_chain,by_slot=defaultdict(list),defaultdict(list)
+        for j,(i,t) in enumerate(edges):
+            by_chain[i].append(j)
+            by_slot[descriptions[i]['platform'],t].append(j)
+            constraints.append(({j:1,track_class[t,descriptions[i]['label']]:-1},0))
+        constraints.extend(({j:1 for j in indices},1) for indices in by_chain.values())
+        constraints.extend(({track_class[t,c]:1 for c in classes},1) for t in tracks)
+        for indices in by_slot.values():
+            for k,left in enumerate(indices):
+                for right in indices[k+1:]:
+                    if overlaps(descriptions[edges[left][0]],descriptions[edges[right][0]]):
+                        constraints.append(({left:1,right:1},1))
+        count=len(edges)+len(track_class)
+        matrix=lil_matrix((len(constraints),count))
+        for row,(coefficients,_) in enumerate(constraints):
+            for col,coefficient in coefficients.items(): matrix[row,col]=coefficient
+        objective=np.r_[-np.array(utilities),np.zeros(len(track_class))]
+        solution=milp(objective,integrality=np.ones(count),bounds=Bounds(0,1),
+                      constraints=LinearConstraint(matrix.tocsr(),-np.inf,[b for _,b in constraints]),
+                      options={'time_limit':20,'mip_rel_gap':.001})
+        if solution.x is None:
+            raise RuntimeError(f'Coherent association failed: {solution.message}')
+        for j in np.flatnonzero(solution.x[:len(edges)]>.5):
+            i,t=edges[j]; groups['track_'+t].append(descriptions[i]);chosen.add(i)
+    for i,c in enumerate(descriptions):
+        if i not in chosen: groups['unlinked_'+c['label']].append(c)
+    return dict(sorted(groups.items()))

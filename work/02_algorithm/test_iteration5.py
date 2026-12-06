@@ -3,7 +3,7 @@ import unittest
 import numpy as np
 import pandas as pd
 from b04_pipeline import Segment, describe_chains, link_local, segment_observations
-from fusion_v5 import split_chains, assign_waveform_tracks
+from fusion_v5 import split_chains, assign_waveform_tracks, assign_coherent
 from state_v5 import extended_features
 from test_iteration4 import chain
 
@@ -70,6 +70,21 @@ class ChainSplitTests(unittest.TestCase):
         groups=assign_waveform_tracks([a,b])
         self.assertLessEqual(len(groups.get('track_t1',[])),1)
         self.assertEqual(sum(len(v) for v in groups.values()),2)
+
+    def test_coherent_tracks_share_one_predicted_class_across_platforms(self):
+        a=chain('a','p1',candidates=[('t1',.1),('t2',.4)])
+        b=chain('b','p2',candidates=[('t1',.1),('t2',.2)])
+        b['scores']=np.array([0.,1.]);b['label']='R02'
+        groups=assign_coherent([a,b])
+        self.assertEqual(len([k for k in groups if k.startswith('track_')]),2)
+        for k,members in groups.items():
+            if k.startswith('track_'): self.assertEqual(len({m['label'] for m in members}),1)
+
+    def test_coherent_assignment_preserves_unmatched_observations(self):
+        a,b=chain('a','p1',candidates=[('t1',.1)]),chain('b','p2')
+        groups=assign_coherent([a,b])
+        self.assertEqual(sum(len(m) for m in groups.values()),2)
+        self.assertTrue(any(k.startswith('unlinked_') for k in groups))
 
 
 if __name__=='__main__': unittest.main()

@@ -1,0 +1,11 @@
+{
+  "stage": 3,
+  "candidates": [
+    "chain_coherent"
+  ],
+  "reason": "Geometric split guard alone still fails block_0500. Test joint association with one predicted class per B track across platforms.",
+  "settings": "geometry threshold .25 degrees; same-platform overlap exclusion; original class-level unmatched fallback",
+  "selection_criteria": "unchanged; no further object candidates in this release",
+  "adaptive_development": true,
+  "historical_holdout_used_for_selection": false
+}

@@ -132,8 +132,8 @@ def run_fold(name):
 
 
 def select():
-    from refine_v5 import REFINEMENTS
-    methods = (*FUSIONS, *REFINEMENTS)
+    from refine_v5 import REFINEMENTS, COHERENT
+    methods = (*FUSIONS, *REFINEMENTS, *COHERENT)
     reports = {name: json.loads((OUT/name/'metrics.json').read_text(encoding='utf-8')) for name in FOLDS}
     def object_vector(trial):
         return np.array([trial['local']['f1'],trial['fusion']['f1'],trial['association']['f1'],trial['class']['macro_f1']])
@@ -161,6 +161,7 @@ def select():
               'state_macro_mean':{m:state_score(m) for m in names},
               'protocol_sha256':sha256(OUT/'protocol.json'), 'official_score_estimated':False,
               'refinement_protocol_sha256':sha256(OUT/'refinement_protocol.json'),
+              'coherent_protocol_sha256':sha256(OUT/'coherent_protocol.json'),
               'historical_holdout_used_for_selection':False}
     save_json(OUT/'selected_config.json', config)
     print('FROZEN', config, flush=True)
