@@ -1,0 +1,30 @@
+# Local datasets, fitted weights, output tables and distributable archives.
+*.csv
+*.joblib
+*.pkl
+*.parquet
+*.npz
+*.npy
+*.zip
+*.tar.gz
+*.exe
+*.msixbundle
+*.part
+*.bin
+*.tmp
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+work/environment/runs/
+work/02_algorithm/experiments/**/source_snapshot/
+work/02_algorithm/experiments/**/cache/
+# Downloaded installer manifests and machine installation records.
+work/environment/*.yaml
+work/environment/wsl-*.txt
+work/environment/wsl-*.json

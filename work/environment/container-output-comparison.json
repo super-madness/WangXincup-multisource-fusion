@@ -1,0 +1,42 @@
+[
+  {
+    "container_output": "work/environment/runs/20261206-003538-V2/output/pulse_predictions.csv",
+    "baseline_output": "work/03_submission/agent_v2_run1/pulse_predictions.csv",
+    "identical": false,
+    "container_sha256": "3721C3B6CCEC86AE33B4207A00B375C7C3D23C26962F997BE7654117BBD67E62",
+    "baseline_sha256": "EF77CC7987203638A58E4FDF9A7B078B90D1D188454731F21AA84178D97D65FA",
+    "newline_normalized_equal": true,
+    "normalized_container_sha256": "3721c3b6ccec86ae33b4207a00b375c7c3d23c26962f997be7654117bbd67e62",
+    "normalized_baseline_sha256": "3721c3b6ccec86ae33b4207a00b375c7c3d23c26962f997be7654117bbd67e62"
+  },
+  {
+    "container_output": "work/environment/runs/20261206-003538-V2/output/object_track_links.csv",
+    "baseline_output": "work/03_submission/agent_v2_run1/object_track_links.csv",
+    "identical": false,
+    "container_sha256": "E7B04C2A0B7E596CE9773FB8F2ED295BE6F7925254FA527F9D8FF3F3BD1B8FAB",
+    "baseline_sha256": "3E82C9142620E3451BF5EB266CD742A69E3FF0F85699EA95D9B72C7EC8AFCDC5",
+    "newline_normalized_equal": true,
+    "normalized_container_sha256": "e7b04c2a0b7e596ce9773fb8f2ed295be6f7925254fa527f9d8ff3f3bd1b8fab",
+    "normalized_baseline_sha256": "e7b04c2a0b7e596ce9773fb8f2ed295be6f7925254fa527f9d8ff3f3bd1b8fab"
+  },
+  {
+    "container_output": "work/environment/runs/20261206-004241-P1ATest/output/pulse_predictions.csv",
+    "baseline_output": "work/03_submission/p1a_test_v3/pulse_predictions.csv",
+    "identical": false,
+    "container_sha256": "FD3643EC6CA406B130FB4C2C412C9F56B2E9DDD0A6347A843523DDE419957FC3",
+    "baseline_sha256": "746217F6BD04B206491F19BC8609C136988C7BC1232F481D338377B558FDB8D6",
+    "newline_normalized_equal": true,
+    "normalized_container_sha256": "fd3643ec6ca406b130fb4c2c412c9f56b2e9ddd0a6347a843523dde419957fc3",
+    "normalized_baseline_sha256": "fd3643ec6ca406b130fb4c2c412c9f56b2e9ddd0a6347a843523dde419957fc3"
+  },
+  {
+    "container_output": "work/environment/runs/20261206-004241-P1ATest/output/object_track_links.csv",
+    "baseline_output": "work/03_submission/p1a_test_v3/object_track_links.csv",
+    "identical": false,
+    "container_sha256": "C56AF4C0BF50E5BA89725D53849D8756E802A99EEA5792FDEFDB075090615285",
+    "baseline_sha256": "BF3B474A7293CC1EF0E7E210C10621A298A5334900101DE2F199F9CF2FA87875",
+    "newline_normalized_equal": true,
+    "normalized_container_sha256": "c56af4c0bf50e5ba89725d53849d8756e802a99eea5792fdefdb075090615285",
+    "normalized_baseline_sha256": "c56af4c0bf50e5ba89725d53849d8756e802a99eea5792fdefdb075090615285"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "mode": "p1a",
+  "variant": "full",
+  "association_policy": "balanced",
+  "state_mode": "aligned",
+  "filename_style": "prefixed",
+  "fusion_mode": "legacy",
+  "input_a": "work\\01_baseline\\p1a_time_split\\validation\\A.csv",
+  "input_b": "work\\01_baseline\\p1a_time_split\\validation\\B.csv",
+  "model": "work\\02_algorithm\\experiments\\iteration4\\p1a-dev-v4.joblib",
+  "prediction_seconds": 38.82,
+  "audit_seconds": 21.81
+}

@@ -1,0 +1,8 @@
+{
+  "training_before": "2026-11-10 09:04:00",
+  "validation_start_inclusive": "2026-11-10 09:04:00",
+  "validation_end_exclusive": "2026-11-10 09:05:00",
+  "validation_pulses": 1771449,
+  "validation_b_rows": 480,
+  "shared_target_instances": true
+}

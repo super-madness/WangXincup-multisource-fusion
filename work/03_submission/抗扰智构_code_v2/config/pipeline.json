@@ -1,0 +1,4 @@
+{
+  "policy": "balanced",
+  "state_mode": "weighted"
+}

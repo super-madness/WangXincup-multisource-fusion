@@ -1,0 +1,14 @@
+{
+  "mode": "v2",
+  "train_a": "B04\u8d5b\u9898-\u8d5b\u9898\u539f\u7406\u7406\u89e3\u6570\u636eV2\\trainA.csv",
+  "input_a": "B04\u8d5b\u9898-\u8d5b\u9898\u539f\u7406\u7406\u89e3\u6570\u636eV2\\testA.csv",
+  "input_b": "B04\u8d5b\u9898-\u8d5b\u9898\u539f\u7406\u7406\u89e3\u6570\u636eV2\\testB.csv",
+  "training_sample": 48000,
+  "prediction_rows": 526199,
+  "objects": 4,
+  "matched_objects": 3,
+  "seed": 42,
+  "association_threshold_degrees": 12,
+  "fit_and_predict_seconds": 2.97,
+  "validation_seconds": 3.9
+}

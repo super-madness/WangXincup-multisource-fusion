@@ -1,0 +1,12 @@
+{
+  "mode": "p1a",
+  "variant": "full",
+  "association_policy": "balanced",
+  "state_mode": "weighted",
+  "filename_style": "platform",
+  "input_a": "B04赛题初赛A榜测试数据\\初赛数据_A榜_A类传感器测试数据.csv",
+  "input_b": "B04赛题初赛A榜测试数据\\初赛数据_A榜_B类传感器测试数据.csv",
+  "model": "D:\\ProgramData\\UESTC\\Postgraduate\\wangxinbei_AIComp\\work\\03_submission\\抗扰智构_code_v3\\model.joblib",
+  "prediction_seconds": 65.94,
+  "audit_seconds": 65.51
+}

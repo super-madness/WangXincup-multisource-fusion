@@ -1,0 +1,15 @@
+{
+  "mode": "v2",
+  "variant": "full",
+  "association_policy": "balanced",
+  "state_mode": "weighted",
+  "plan_source": "fallback",
+  "plan_reason": "本地安全默认计划",
+  "agent_attempt": 1,
+  "filename_style": "platform",
+  "input_a": "B04赛题-赛题原理理解数据V2\\testA.csv",
+  "input_b": "B04赛题-赛题原理理解数据V2\\testB.csv",
+  "model": "work\\03_submission\\v4_v2_agent_model.joblib",
+  "prediction_seconds": 2.81,
+  "audit_seconds": 3.82
+}

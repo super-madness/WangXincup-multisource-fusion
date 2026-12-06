@@ -1,0 +1,48 @@
+[
+  {
+    "time": "2026-12-05T07:12:08.975393+00:00",
+    "event": "fallback_plan",
+    "plan": {
+      "variant": "full",
+      "policy": "balanced",
+      "state_mode": "weighted",
+      "retry_on_validation_error": true,
+      "reason": "本地安全默认计划",
+      "source": "fallback"
+    },
+    "reason": "LLM 环境变量未完整注入"
+  },
+  {
+    "time": "2026-12-05T07:12:11.678767+00:00",
+    "event": "validation_failed",
+    "attempt": 1,
+    "error": "forced validation failureforced for retry test"
+  },
+  {
+    "time": "2026-12-05T07:12:11.679462+00:00",
+    "event": "fallback_repair",
+    "plan": {
+      "variant": "full",
+      "policy": "initial",
+      "state_mode": "plain",
+      "retry_on_validation_error": true,
+      "reason": "校验失败后的本地保守重试",
+      "source": "fallback"
+    },
+    "error": "forced validation failureforced for retry test"
+  },
+  {
+    "time": "2026-12-05T07:12:17.618228+00:00",
+    "event": "completed",
+    "attempt": 2,
+    "plan": {
+      "variant": "full",
+      "policy": "initial",
+      "state_mode": "plain",
+      "retry_on_validation_error": true,
+      "reason": "校验失败后的本地保守重试",
+      "source": "fallback"
+    },
+    "elapsed_seconds": 8.64
+  }
+]

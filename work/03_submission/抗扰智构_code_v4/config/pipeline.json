@@ -1,0 +1,5 @@
+{
+  "variant": "full",
+  "policy": "balanced",
+  "state_mode": "weighted"
+}

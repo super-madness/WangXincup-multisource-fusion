@@ -1,0 +1,14 @@
+{
+  "mode": "p1a",
+  "train_a": "work\\01_baseline\\p1a_time_split\\train\\A.csv",
+  "input_a": "work\\01_baseline\\p1a_time_split\\validation\\A.csv",
+  "input_b": "work\\01_baseline\\p1a_time_split\\validation\\B.csv",
+  "training_sample": 1874776,
+  "prediction_rows": 2930246,
+  "objects": 8,
+  "matched_objects": 8,
+  "seed": 42,
+  "association_threshold_degrees": 12,
+  "fit_and_predict_seconds": 45.48,
+  "validation_seconds": 22.5
+}

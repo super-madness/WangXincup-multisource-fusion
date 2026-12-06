@@ -1,0 +1,326 @@
+{
+  "scenario_id": "m0",
+  "data_version": "test",
+  "objects": [
+    {
+      "object_id": "O0001",
+      "target_class": "R05",
+      "class_support": 0.8825,
+      "track_id": "3",
+      "link_status": "matched",
+      "pulse_count": 139514,
+      "observations": [
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0001",
+          "start": 0.2,
+          "end": 46.7,
+          "pulse_count": 56694,
+          "example_pulse_id": "1",
+          "candidate_tracks": [
+            {
+              "track_id": "3",
+              "median_error_deg": 0.01789549393099321,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 94
+            },
+            {
+              "track_id": "1",
+              "median_error_deg": 19.212294838215342,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0001",
+          "start": 55.2,
+          "end": 66.0,
+          "pulse_count": 13063,
+          "example_pulse_id": "439874",
+          "candidate_tracks": [
+            {
+              "track_id": "3",
+              "median_error_deg": 0.014652637966207749,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 23
+            },
+            {
+              "track_id": "1",
+              "median_error_deg": 18.353232298619872,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0001",
+          "start": 0.2,
+          "end": 46.7,
+          "pulse_count": 56694,
+          "example_pulse_id": "3",
+          "candidate_tracks": [
+            {
+              "track_id": "3",
+              "median_error_deg": 0.01881480504893318,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 94
+            },
+            {
+              "track_id": "1",
+              "median_error_deg": 0.22150907369206152,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 94
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0001",
+          "start": 55.2,
+          "end": 66.0,
+          "pulse_count": 13063,
+          "example_pulse_id": "439876",
+          "candidate_tracks": [
+            {
+              "track_id": "3",
+              "median_error_deg": 0.02720529081005907,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 23
+            },
+            {
+              "track_id": "1",
+              "median_error_deg": 0.1911809711147896,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 23
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 120107,
+        "1": 19407
+      }
+    },
+    {
+      "object_id": "O0002",
+      "target_class": "R01",
+      "class_support": 0.6025,
+      "track_id": "",
+      "link_status": "no_match",
+      "pulse_count": 22272,
+      "observations": [
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "C00006",
+          "start": 33.2,
+          "end": 41.2,
+          "pulse_count": 11520,
+          "example_pulse_id": "267730",
+          "candidate_tracks": [
+            {
+              "track_id": "1",
+              "median_error_deg": 0.06904041024000662,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 12
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 0.07088528033162333,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 12
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "C00005",
+          "start": 9.1,
+          "end": 16.8,
+          "pulse_count": 10752,
+          "example_pulse_id": "71719",
+          "candidate_tracks": [
+            {
+              "track_id": "1",
+              "median_error_deg": 0.023873458819409166,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 8
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 0.11286203693397567,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 8
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 16573,
+        "1": 5699
+      }
+    },
+    {
+      "object_id": "O0003",
+      "target_class": "R02",
+      "class_support": 0.7368,
+      "track_id": "",
+      "link_status": "no_match",
+      "pulse_count": 117397,
+      "observations": [
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "C00004",
+          "start": 5.9,
+          "end": 66.0,
+          "pulse_count": 61845,
+          "example_pulse_id": "43407",
+          "candidate_tracks": [
+            {
+              "track_id": "2",
+              "median_error_deg": 0.08128336311207818,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 116
+            },
+            {
+              "track_id": "1",
+              "median_error_deg": 0.42570118909756616,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 116
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "C00011",
+          "start": 20.0,
+          "end": 60.2,
+          "pulse_count": 47360,
+          "example_pulse_id": "155268",
+          "candidate_tracks": [
+            {
+              "track_id": "1",
+              "median_error_deg": 0.09013135013449869,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 70
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 0.10020764742615995,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 70
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "C00010",
+          "start": 2.1,
+          "end": 7.4,
+          "pulse_count": 8192,
+          "example_pulse_id": "12753",
+          "candidate_tracks": [
+            {
+              "track_id": "2",
+              "median_error_deg": 0.07325634075078824,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 4
+            },
+            {
+              "track_id": "1",
+              "median_error_deg": 0.1391229326290926,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 4
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 57681,
+        "1": 59716
+      }
+    },
+    {
+      "object_id": "O0004",
+      "target_class": "R06",
+      "class_support": 0.859,
+      "track_id": "",
+      "link_status": "no_match",
+      "pulse_count": 247016,
+      "observations": [
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "C00002",
+          "start": 0.2,
+          "end": 66.0,
+          "pulse_count": 123508,
+          "example_pulse_id": "2",
+          "candidate_tracks": [
+            {
+              "track_id": "2",
+              "median_error_deg": 17.111928867136044,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            },
+            {
+              "track_id": "1",
+              "median_error_deg": 22.956893962004074,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "C00008",
+          "start": 0.2,
+          "end": 66.0,
+          "pulse_count": 123508,
+          "example_pulse_id": "4",
+          "candidate_tracks": [
+            {
+              "track_id": "1",
+              "median_error_deg": 0.030373989689479686,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 133
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 0.10992493836329231,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 133
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 183206,
+        "1": 63810
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mode": "p1a",
+  "variant": "full",
+  "association_policy": "balanced",
+  "state_mode": "weighted",
+  "plan_source": "fallback",
+  "plan_reason": "本地安全默认计划",
+  "agent_attempt": 1,
+  "filename_style": "platform",
+  "input_a": "work\\01_baseline\\p1a_time_split\\validation\\A.csv",
+  "input_b": "work\\01_baseline\\p1a_time_split\\validation\\B.csv",
+  "model": "D:\\ProgramData\\UESTC\\Postgraduate\\wangxinbei_AIComp\\work\\03_submission\\抗扰智构_code_v4\\model.joblib",
+  "prediction_seconds": 23.38,
+  "audit_seconds": 23.54
+}

@@ -1,0 +1,1860 @@
+{
+  "scenario_id": "P1A",
+  "data_version": "train",
+  "objects": [
+    {
+      "object_id": "O0001",
+      "target_class": "R01",
+      "class_support": 0.9599,
+      "track_id": "1",
+      "link_status": "matched",
+      "pulse_count": 11776,
+      "observations": [
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0001",
+          "start": "2026-11-10 09:06:59.809",
+          "end": "2026-11-10 09:07:17.029",
+          "pulse_count": 11776,
+          "example_pulse_id": "14477974",
+          "candidate_tracks": [
+            {
+              "track_id": "1",
+              "median_error_deg": 0.47428988806375116,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 28
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 1.0513619107155847,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 28
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 5866,
+        "1": 1596,
+        "2": 4314
+      }
+    },
+    {
+      "object_id": "O0002",
+      "target_class": "R06",
+      "class_support": 0.902,
+      "track_id": "10",
+      "link_status": "matched",
+      "pulse_count": 13184,
+      "observations": [
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0002",
+          "start": "2026-11-10 09:07:08.333",
+          "end": "2026-11-10 09:08:19.638",
+          "pulse_count": 12416,
+          "example_pulse_id": "14624780",
+          "candidate_tracks": [
+            {
+              "track_id": "10",
+              "median_error_deg": 0.19414497468389413,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 144
+            },
+            {
+              "track_id": "9",
+              "median_error_deg": 2.0523348259531673,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 144
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0002",
+          "start": "2026-11-10 09:06:53.373",
+          "end": "2026-11-10 09:06:53.611",
+          "pulse_count": 256,
+          "example_pulse_id": "14358539",
+          "candidate_tracks": [
+            {
+              "track_id": "10",
+              "median_error_deg": 0.27825021370288994,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 1.0530350094103085,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0002",
+          "start": "2026-11-10 09:06:39.125",
+          "end": "2026-11-10 09:06:39.125",
+          "pulse_count": 256,
+          "example_pulse_id": "14018817",
+          "candidate_tracks": [
+            {
+              "track_id": "10",
+              "median_error_deg": 1.0233012238867332,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 2.4832569784489635,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0002",
+          "start": "2026-11-10 09:06:18.573",
+          "end": "2026-11-10 09:06:23.503",
+          "pulse_count": 128,
+          "example_pulse_id": "13336315",
+          "candidate_tracks": [
+            {
+              "track_id": "10",
+              "median_error_deg": 0.38795479888619866,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 3
+            },
+            {
+              "track_id": "9",
+              "median_error_deg": 1.4823490223342333,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 3
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0002",
+          "start": "2026-11-10 09:06:38.419",
+          "end": "2026-11-10 09:06:38.419",
+          "pulse_count": 128,
+          "example_pulse_id": "14003427",
+          "candidate_tracks": [
+            {
+              "track_id": "10",
+              "median_error_deg": 0.49739689324158576,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "9",
+              "median_error_deg": 1.6490211310716347,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 1351,
+        "1": 121,
+        "2": 11712
+      }
+    },
+    {
+      "object_id": "O0003",
+      "target_class": "R08",
+      "class_support": 0.6697,
+      "track_id": "11",
+      "link_status": "matched",
+      "pulse_count": 256663,
+      "observations": [
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0003",
+          "start": "2026-11-10 09:07:14.752",
+          "end": "2026-11-10 09:08:19.736",
+          "pulse_count": 86799,
+          "example_pulse_id": "14717936",
+          "candidate_tracks": [
+            {
+              "track_id": "11",
+              "median_error_deg": 0.20603146693181884,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 119
+            },
+            {
+              "track_id": "7",
+              "median_error_deg": 2.18276225155131,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 119
+            }
+          ]
+        },
+        {
+          "platform_id": "103002",
+          "local_cluster_id": "L_O0003",
+          "start": "2026-11-10 09:06:16.240",
+          "end": "2026-11-10 09:07:07.207",
+          "pulse_count": 72162,
+          "example_pulse_id": "13227528",
+          "candidate_tracks": [
+            {
+              "track_id": "11",
+              "median_error_deg": 0.1506951568157433,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 101
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 1.1935312319182572,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 101
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0003",
+          "start": "2026-11-10 09:06:10.243",
+          "end": "2026-11-10 09:08:20.004",
+          "pulse_count": 70617,
+          "example_pulse_id": "12938825",
+          "candidate_tracks": [
+            {
+              "track_id": "11",
+              "median_error_deg": 0.6873381970576986,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 261
+            },
+            {
+              "track_id": "9",
+              "median_error_deg": 1.0572431867026353,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 261
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0003",
+          "start": "2026-11-10 09:07:35.211",
+          "end": "2026-11-10 09:08:19.266",
+          "pulse_count": 10284,
+          "example_pulse_id": "15063234",
+          "candidate_tracks": [
+            {
+              "track_id": "11",
+              "median_error_deg": 1.0506218271929697,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 68
+            },
+            {
+              "track_id": "9",
+              "median_error_deg": 3.1825656396396056,
+              "coverage": 1.0,
+              "support": 0.8887592376507195,
+              "support_windows": 63
+            }
+          ]
+        },
+        {
+          "platform_id": "103002",
+          "local_cluster_id": "L_O0003",
+          "start": "2026-11-10 09:07:38.088",
+          "end": "2026-11-10 09:08:19.807",
+          "pulse_count": 3808,
+          "example_pulse_id": "15110903",
+          "candidate_tracks": [
+            {
+              "track_id": "11",
+              "median_error_deg": 0.16181451095049226,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 84
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 2.8071582672040734,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 84
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0003",
+          "start": "2026-11-10 09:06:57.211",
+          "end": "2026-11-10 09:07:38.051",
+          "pulse_count": 8456,
+          "example_pulse_id": "14428342",
+          "candidate_tracks": [
+            {
+              "track_id": "11",
+              "median_error_deg": 0.44856890669558425,
+              "coverage": 1.0,
+              "support": 0.9923131504257332,
+              "support_windows": 49
+            },
+            {
+              "track_id": "8",
+              "median_error_deg": 3.033466173753922,
+              "coverage": 1.0,
+              "support": 0.9839167455061495,
+              "support_windows": 48
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0003",
+          "start": "2026-11-10 09:07:50.400",
+          "end": "2026-11-10 09:08:19.920",
+          "pulse_count": 4341,
+          "example_pulse_id": "15311929",
+          "candidate_tracks": [
+            {
+              "track_id": "11",
+              "median_error_deg": 0.6918106163955713,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 26
+            },
+            {
+              "track_id": "8",
+              "median_error_deg": 3.133245579474746,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 26
+            }
+          ]
+        },
+        {
+          "platform_id": "103002",
+          "local_cluster_id": "L_O0003",
+          "start": "2026-11-10 09:07:26.977",
+          "end": "2026-11-10 09:07:27.119",
+          "pulse_count": 160,
+          "example_pulse_id": "14920337",
+          "candidate_tracks": [
+            {
+              "track_id": "11",
+              "median_error_deg": 0.08600320565186337,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 2.6896514103033553,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0003",
+          "start": "2026-11-10 09:08:20.004",
+          "end": "2026-11-10 09:08:20.004",
+          "pulse_count": 20,
+          "example_pulse_id": "15868759",
+          "candidate_tracks": [
+            {
+              "track_id": "11",
+              "median_error_deg": 0.326960716742974,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "8",
+              "median_error_deg": 2.0584429132695448,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            }
+          ]
+        },
+        {
+          "platform_id": "103002",
+          "local_cluster_id": "L_O0003",
+          "start": "2026-11-10 09:07:16.180",
+          "end": "2026-11-10 09:07:16.180",
+          "pulse_count": 16,
+          "example_pulse_id": "14741496",
+          "candidate_tracks": [
+            {
+              "track_id": "11",
+              "median_error_deg": 0.570719283882454,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "3",
+              "median_error_deg": 1.6031881440624716,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 184392,
+        "1": 9397,
+        "2": 62874
+      }
+    },
+    {
+      "object_id": "O0004",
+      "target_class": "R06",
+      "class_support": 0.8797,
+      "track_id": "12",
+      "link_status": "matched",
+      "pulse_count": 121369,
+      "observations": [
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0004",
+          "start": "2026-11-10 09:07:13.159",
+          "end": "2026-11-10 09:08:20.003",
+          "pulse_count": 121369,
+          "example_pulse_id": "14697332",
+          "candidate_tracks": [
+            {
+              "track_id": "12",
+              "median_error_deg": 0.7179412736627739,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 119
+            },
+            {
+              "track_id": "10",
+              "median_error_deg": 1.6292391734061198,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 119
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 114758,
+        "1": 6076,
+        "2": 535
+      }
+    },
+    {
+      "object_id": "O0005",
+      "target_class": "R01",
+      "class_support": 0.8115,
+      "track_id": "2",
+      "link_status": "matched",
+      "pulse_count": 245003,
+      "observations": [
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0005",
+          "start": "2026-11-10 09:06:10.033",
+          "end": "2026-11-10 09:06:14.270",
+          "pulse_count": 3584,
+          "example_pulse_id": "12938819",
+          "candidate_tracks": [
+            {
+              "track_id": "2",
+              "median_error_deg": 0.18045415673253729,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 9
+            },
+            {
+              "track_id": "1",
+              "median_error_deg": 6.451736358959806,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0005",
+          "start": "2026-11-10 09:06:10.207",
+          "end": "2026-11-10 09:06:34.638",
+          "pulse_count": 226251,
+          "example_pulse_id": "12938810",
+          "candidate_tracks": [
+            {
+              "track_id": "2",
+              "median_error_deg": 0.6317432216932275,
+              "coverage": 1.0,
+              "support": 0.9991513849662543,
+              "support_windows": 46
+            },
+            {
+              "track_id": "8",
+              "median_error_deg": 3.386378751982704,
+              "coverage": 1.0,
+              "support": 0.9600001767947987,
+              "support_windows": 44
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0005",
+          "start": "2026-11-10 09:06:53.335",
+          "end": "2026-11-10 09:07:07.211",
+          "pulse_count": 15168,
+          "example_pulse_id": "14354326",
+          "candidate_tracks": [
+            {
+              "track_id": "2",
+              "median_error_deg": 0.3171550060868924,
+              "coverage": 1.0,
+              "support": 0.759493670886076,
+              "support_windows": 14
+            },
+            {
+              "track_id": "6",
+              "median_error_deg": 3.099811897811179,
+              "coverage": 1.0,
+              "support": 0.679324894514768,
+              "support_windows": 13
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 234629,
+        "1": 5328,
+        "2": 5046
+      }
+    },
+    {
+      "object_id": "O0006",
+      "target_class": "R02",
+      "class_support": 0.7432,
+      "track_id": "3",
+      "link_status": "matched",
+      "pulse_count": 31445,
+      "observations": [
+        {
+          "platform_id": "103002",
+          "local_cluster_id": "L_O0006",
+          "start": "2026-11-10 09:06:10.217",
+          "end": "2026-11-10 09:06:39.210",
+          "pulse_count": 19477,
+          "example_pulse_id": "12950525",
+          "candidate_tracks": [
+            {
+              "track_id": "3",
+              "median_error_deg": 0.5649078954035645,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 59
+            },
+            {
+              "track_id": "11",
+              "median_error_deg": 1.7549782710276531,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 59
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0006",
+          "start": "2026-11-10 09:07:25.477",
+          "end": "2026-11-10 09:07:34.815",
+          "pulse_count": 8640,
+          "example_pulse_id": "14892890",
+          "candidate_tracks": [
+            {
+              "track_id": "3",
+              "median_error_deg": 0.1169199482931873,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 20
+            },
+            {
+              "track_id": "1",
+              "median_error_deg": 1.4627238841889465,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 20
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0006",
+          "start": "2026-11-10 09:07:46.888",
+          "end": "2026-11-10 09:07:53.214",
+          "pulse_count": 3328,
+          "example_pulse_id": "15259121",
+          "candidate_tracks": [
+            {
+              "track_id": "3",
+              "median_error_deg": 0.11725940289787218,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 10
+            },
+            {
+              "track_id": "6",
+              "median_error_deg": 11.67272227334253,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 4699,
+        "1": 1943,
+        "2": 24803
+      }
+    },
+    {
+      "object_id": "O0007",
+      "target_class": "R03",
+      "class_support": 0.7268,
+      "track_id": "4",
+      "link_status": "matched",
+      "pulse_count": 465722,
+      "observations": [
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0007",
+          "start": "2026-11-10 09:06:10.141",
+          "end": "2026-11-10 09:08:20.004",
+          "pulse_count": 335928,
+          "example_pulse_id": "12938820",
+          "candidate_tracks": [
+            {
+              "track_id": "4",
+              "median_error_deg": 0.21848822831879033,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 261
+            },
+            {
+              "track_id": "10",
+              "median_error_deg": 2.7956040801553854,
+              "coverage": 1.0,
+              "support": 0.672605439260794,
+              "support_windows": 178
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0007",
+          "start": "2026-11-10 09:07:48.259",
+          "end": "2026-11-10 09:08:20.004",
+          "pulse_count": 79455,
+          "example_pulse_id": "15279290",
+          "candidate_tracks": [
+            {
+              "track_id": "4",
+              "median_error_deg": 0.3577959800702786,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 65
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 4.646278593674879,
+              "coverage": 1.0,
+              "support": 0.3879806179598515,
+              "support_windows": 26
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0007",
+          "start": "2026-11-10 09:06:10.141",
+          "end": "2026-11-10 09:06:22.128",
+          "pulse_count": 29546,
+          "example_pulse_id": "12938813",
+          "candidate_tracks": [
+            {
+              "track_id": "4",
+              "median_error_deg": 0.3373927333886968,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 25
+            },
+            {
+              "track_id": "7",
+              "median_error_deg": 6.286167896575165,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0007",
+          "start": "2026-11-10 09:06:40.473",
+          "end": "2026-11-10 09:06:49.216",
+          "pulse_count": 20025,
+          "example_pulse_id": "14055329",
+          "candidate_tracks": [
+            {
+              "track_id": "4",
+              "median_error_deg": 0.17880453527942564,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 19
+            },
+            {
+              "track_id": "10",
+              "median_error_deg": 1.0606547103691355,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 19
+            }
+          ]
+        },
+        {
+          "platform_id": "103002",
+          "local_cluster_id": "L_O0007",
+          "start": "2026-11-10 09:06:10.220",
+          "end": "2026-11-10 09:06:12.220",
+          "pulse_count": 768,
+          "example_pulse_id": "12950538",
+          "candidate_tracks": [
+            {
+              "track_id": "4",
+              "median_error_deg": 0.0548544778221185,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 5
+            },
+            {
+              "track_id": "8",
+              "median_error_deg": 0.19554065509839802,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 5
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 456669,
+        "1": 1247,
+        "2": 7806
+      }
+    },
+    {
+      "object_id": "O0008",
+      "target_class": "R04",
+      "class_support": 0.8363,
+      "track_id": "5",
+      "link_status": "matched",
+      "pulse_count": 458772,
+      "observations": [
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0008",
+          "start": "2026-11-10 09:06:19.236",
+          "end": "2026-11-10 09:08:20.003",
+          "pulse_count": 285716,
+          "example_pulse_id": "13354555",
+          "candidate_tracks": [
+            {
+              "track_id": "5",
+              "median_error_deg": 0.43802768998904185,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 243
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 113.93849104566044,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0008",
+          "start": "2026-11-10 09:06:10.261",
+          "end": "2026-11-10 09:07:26.121",
+          "pulse_count": 173056,
+          "example_pulse_id": "12938824",
+          "candidate_tracks": [
+            {
+              "track_id": "5",
+              "median_error_deg": 0.13593360559355006,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 153
+            },
+            {
+              "track_id": "8",
+              "median_error_deg": 13.62247832640793,
+              "coverage": 1.0,
+              "support": 0.07585983727810651,
+              "support_windows": 11
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 458772
+      }
+    },
+    {
+      "object_id": "O0009",
+      "target_class": "R05",
+      "class_support": 0.7701,
+      "track_id": "7",
+      "link_status": "matched",
+      "pulse_count": 316056,
+      "observations": [
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0009",
+          "start": "2026-11-10 09:06:10.249",
+          "end": "2026-11-10 09:08:20.003",
+          "pulse_count": 291854,
+          "example_pulse_id": "12938816",
+          "candidate_tracks": [
+            {
+              "track_id": "7",
+              "median_error_deg": 0.23879918287750002,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 261
+            },
+            {
+              "track_id": "11",
+              "median_error_deg": 2.8752525238332396,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 261
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0009",
+          "start": "2026-11-10 09:06:10.436",
+          "end": "2026-11-10 09:08:20.003",
+          "pulse_count": 18314,
+          "example_pulse_id": "12938818",
+          "candidate_tracks": [
+            {
+              "track_id": "7",
+              "median_error_deg": 0.28926380211188985,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 197
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 6.735250668463976,
+              "coverage": 1.0,
+              "support": 0.22152451676313203,
+              "support_windows": 50
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0009",
+          "start": "2026-11-10 09:07:49.393",
+          "end": "2026-11-10 09:08:19.812",
+          "pulse_count": 5312,
+          "example_pulse_id": "15300670",
+          "candidate_tracks": [
+            {
+              "track_id": "7",
+              "median_error_deg": 0.09912203525009033,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 62
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 7.056639275768077,
+              "coverage": 1.0,
+              "support": 0.03614457831325301,
+              "support_windows": 2
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0009",
+          "start": "2026-11-10 09:07:34.411",
+          "end": "2026-11-10 09:07:34.611",
+          "pulse_count": 256,
+          "example_pulse_id": "15048334",
+          "candidate_tracks": [
+            {
+              "track_id": "7",
+              "median_error_deg": 0.08314689453619906,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 7.252394356654619,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0009",
+          "start": "2026-11-10 09:07:04.532",
+          "end": "2026-11-10 09:07:04.532",
+          "pulse_count": 128,
+          "example_pulse_id": "14561568",
+          "candidate_tracks": [
+            {
+              "track_id": "7",
+              "median_error_deg": 0.01678937921292345,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 1.6123788916594037,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0009",
+          "start": "2026-11-10 09:07:19.476",
+          "end": "2026-11-10 09:07:19.503",
+          "pulse_count": 128,
+          "example_pulse_id": "14793126",
+          "candidate_tracks": [
+            {
+              "track_id": "7",
+              "median_error_deg": 0.1244951846572917,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 4.867680882311561,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0009",
+          "start": "2026-11-10 09:06:10.239",
+          "end": "2026-11-10 09:06:10.239",
+          "pulse_count": 64,
+          "example_pulse_id": "12952555",
+          "candidate_tracks": [
+            {
+              "track_id": "7",
+              "median_error_deg": 0.02652572745409998,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 10.318812288549026,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 240654,
+        "1": 2219,
+        "2": 73183
+      }
+    },
+    {
+      "object_id": "O0010",
+      "target_class": "R05",
+      "class_support": 0.7114,
+      "track_id": "8",
+      "link_status": "matched",
+      "pulse_count": 136652,
+      "observations": [
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:06:10.249",
+          "end": "2026-11-10 09:07:24.812",
+          "pulse_count": 98417,
+          "example_pulse_id": "12938811",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.7207333898098227,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 111
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 7.509277450231423,
+              "coverage": 1.0,
+              "support": 0.29622930997693486,
+              "support_windows": 26
+            }
+          ]
+        },
+        {
+          "platform_id": "103002",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:06:10.212",
+          "end": "2026-11-10 09:08:20.003",
+          "pulse_count": 34692,
+          "example_pulse_id": "12938831",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.18671476455006086,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 260
+            },
+            {
+              "track_id": "7",
+              "median_error_deg": 2.66493653036261,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 260
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:07:59.411",
+          "end": "2026-11-10 09:08:04.360",
+          "pulse_count": 448,
+          "example_pulse_id": "15485400",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.2932233967183464,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 3.6489360044304107,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:07:29.393",
+          "end": "2026-11-10 09:07:34.360",
+          "pulse_count": 384,
+          "example_pulse_id": "14960970",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.30637132371663256,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 8.777245341844662,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:07:44.360",
+          "end": "2026-11-10 09:07:49.393",
+          "pulse_count": 384,
+          "example_pulse_id": "15217941",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.17520657891037672,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 6.724394889325254,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:07:54.960",
+          "end": "2026-11-10 09:07:55.039",
+          "pulse_count": 320,
+          "example_pulse_id": "15403369",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.15217694939009618,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 0.6679946586298371,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:07:14.463",
+          "end": "2026-11-10 09:07:19.452",
+          "pulse_count": 305,
+          "example_pulse_id": "14715711",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.14553682964830728,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 8.140757240147963,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:06:59.529",
+          "end": "2026-11-10 09:07:04.532",
+          "pulse_count": 271,
+          "example_pulse_id": "14472779",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.2299248437935404,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 7.792407362940253,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:07:39.933",
+          "end": "2026-11-10 09:07:40.112",
+          "pulse_count": 256,
+          "example_pulse_id": "15141673",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.17611791744047878,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 3.415322418056121,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:08:09.946",
+          "end": "2026-11-10 09:08:10.012",
+          "pulse_count": 256,
+          "example_pulse_id": "15678653",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.28561640935444643,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 1.0107076597030584,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:06:44.592",
+          "end": "2026-11-10 09:06:49.559",
+          "pulse_count": 256,
+          "example_pulse_id": "14159875",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.21758897447637082,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "2",
+              "median_error_deg": 6.658513834809966,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:07:24.973",
+          "end": "2026-11-10 09:07:25.025",
+          "pulse_count": 192,
+          "example_pulse_id": "14884610",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.18687242266628346,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 5.95838142625513,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:06:10.805",
+          "end": "2026-11-10 09:06:10.805",
+          "pulse_count": 128,
+          "example_pulse_id": "12981421",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.47297194097257034,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 7.964888635721792,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:08:18.733",
+          "end": "2026-11-10 09:08:18.733",
+          "pulse_count": 128,
+          "example_pulse_id": "15846601",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.03016431681842846,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 0.4169260853739729,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:07:52.023",
+          "end": "2026-11-10 09:07:52.023",
+          "pulse_count": 87,
+          "example_pulse_id": "15348473",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.7072108393346355,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "11",
+              "median_error_deg": 3.676805861119817,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:06:25.319",
+          "end": "2026-11-10 09:06:25.319",
+          "pulse_count": 64,
+          "example_pulse_id": "13607641",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.3492771976447102,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 8.147442594313958,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "103001",
+          "local_cluster_id": "L_O0010",
+          "start": "2026-11-10 09:07:10.092",
+          "end": "2026-11-10 09:07:10.092",
+          "pulse_count": 64,
+          "example_pulse_id": "14652039",
+          "candidate_tracks": [
+            {
+              "track_id": "8",
+              "median_error_deg": 0.41916104419368594,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 6.765537073836555,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 89133,
+        "1": 2689,
+        "2": 44830
+      }
+    },
+    {
+      "object_id": "O0011",
+      "target_class": "R07",
+      "class_support": 0.528,
+      "track_id": "9",
+      "link_status": "matched",
+      "pulse_count": 656849,
+      "observations": [
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "L_O0011",
+          "start": "2026-11-10 09:06:10.243",
+          "end": "2026-11-10 09:08:19.733",
+          "pulse_count": 303649,
+          "example_pulse_id": "12938822",
+          "candidate_tracks": [
+            {
+              "track_id": "9",
+              "median_error_deg": 1.9961604451452786,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 260
+            },
+            {
+              "track_id": "11",
+              "median_error_deg": 3.2619303892540614,
+              "coverage": 1.0,
+              "support": 0.691245484095123,
+              "support_windows": 141
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "L_O0011",
+          "start": "2026-11-10 09:06:10.243",
+          "end": "2026-11-10 09:08:19.744",
+          "pulse_count": 242810,
+          "example_pulse_id": "12938815",
+          "candidate_tracks": [
+            {
+              "track_id": "9",
+              "median_error_deg": 1.073968901300134,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 260
+            },
+            {
+              "track_id": "11",
+              "median_error_deg": 2.1241971940964675,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 260
+            }
+          ]
+        },
+        {
+          "platform_id": "103002",
+          "local_cluster_id": "L_O0011",
+          "start": "2026-11-10 09:06:10.244",
+          "end": "2026-11-10 09:08:19.843",
+          "pulse_count": 110390,
+          "example_pulse_id": "12938827",
+          "candidate_tracks": [
+            {
+              "track_id": "9",
+              "median_error_deg": 0.17005086231151267,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 260
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 3.77590642728768,
+              "coverage": 1.0,
+              "support": 0.9994202373403388,
+              "support_windows": 259
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 521140,
+        "1": 19986,
+        "2": 115723
+      }
+    },
+    {
+      "object_id": "O0012",
+      "target_class": "R01",
+      "class_support": 0.8237,
+      "track_id": "",
+      "link_status": "no_match",
+      "pulse_count": 32000,
+      "observations": [
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "C00036",
+          "start": "2026-11-10 09:06:10.243",
+          "end": "2026-11-10 09:06:13.222",
+          "pulse_count": 32000,
+          "example_pulse_id": "12938809",
+          "candidate_tracks": [
+            {
+              "track_id": "6",
+              "median_error_deg": 1.021791385201027,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 7
+            },
+            {
+              "track_id": "3",
+              "median_error_deg": 1.140611093840846,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 7
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 31935,
+        "2": 65
+      }
+    },
+    {
+      "object_id": "O0013",
+      "target_class": "R03",
+      "class_support": 0.6273,
+      "track_id": "",
+      "link_status": "no_match",
+      "pulse_count": 131468,
+      "observations": [
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "C00050",
+          "start": "2026-11-10 09:06:10.250",
+          "end": "2026-11-10 09:06:49.538",
+          "pulse_count": 123462,
+          "example_pulse_id": "12938812",
+          "candidate_tracks": [
+            {
+              "track_id": "5",
+              "median_error_deg": 14.354575349527948,
+              "coverage": 1.0,
+              "support": 0.3649381996079765,
+              "support_windows": 18
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 28.147998495460143,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "C00055",
+          "start": "2026-11-10 09:07:58.838",
+          "end": "2026-11-10 09:08:20.003",
+          "pulse_count": 7266,
+          "example_pulse_id": "15468485",
+          "candidate_tracks": [
+            {
+              "track_id": "12",
+              "median_error_deg": 44.62215338380517,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 49.478832847612864,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "C00033",
+          "start": "2026-11-10 09:08:12.275",
+          "end": "2026-11-10 09:08:12.275",
+          "pulse_count": 740,
+          "example_pulse_id": "15720000",
+          "candidate_tracks": [
+            {
+              "track_id": "10",
+              "median_error_deg": 5.290436801235103,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            },
+            {
+              "track_id": "4",
+              "median_error_deg": 6.197155190143405,
+              "coverage": 1.0,
+              "support": 0.0,
+              "support_windows": 0
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 126812,
+        "1": 773,
+        "2": 3883
+      }
+    },
+    {
+      "object_id": "O0014",
+      "target_class": "R06",
+      "class_support": 0.8856,
+      "track_id": "",
+      "link_status": "no_match",
+      "pulse_count": 53245,
+      "observations": [
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "C00057",
+          "start": "2026-11-10 09:06:10.249",
+          "end": "2026-11-10 09:06:28.212",
+          "pulse_count": 28503,
+          "example_pulse_id": "12938814",
+          "candidate_tracks": [
+            {
+              "track_id": "9",
+              "median_error_deg": 0.7524462978561246,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 27
+            },
+            {
+              "track_id": "11",
+              "median_error_deg": 1.4063102114655806,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 27
+            }
+          ]
+        },
+        {
+          "platform_id": "103002",
+          "local_cluster_id": "C00026",
+          "start": "2026-11-10 09:06:10.239",
+          "end": "2026-11-10 09:08:19.693",
+          "pulse_count": 20119,
+          "example_pulse_id": "12941084",
+          "candidate_tracks": [
+            {
+              "track_id": "9",
+              "median_error_deg": 1.4916347714469396,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 236
+            },
+            {
+              "track_id": "10",
+              "median_error_deg": 3.124602837618383,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 236
+            }
+          ]
+        },
+        {
+          "platform_id": "104002",
+          "local_cluster_id": "C00061",
+          "start": "2026-11-10 09:06:49.611",
+          "end": "2026-11-10 09:07:25.319",
+          "pulse_count": 3599,
+          "example_pulse_id": "14294617",
+          "candidate_tracks": [
+            {
+              "track_id": "9",
+              "median_error_deg": 0.7820401179607472,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 34
+            },
+            {
+              "track_id": "11",
+              "median_error_deg": 2.3310710515612385,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 34
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "C00038",
+          "start": "2026-11-10 09:06:42.892",
+          "end": "2026-11-10 09:06:47.852",
+          "pulse_count": 448,
+          "example_pulse_id": "14111479",
+          "candidate_tracks": [
+            {
+              "track_id": "4",
+              "median_error_deg": 0.2907872249689518,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 0.5356066151202441,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "C00040",
+          "start": "2026-11-10 09:06:57.865",
+          "end": "2026-11-10 09:07:02.879",
+          "pulse_count": 448,
+          "example_pulse_id": "14438905",
+          "candidate_tracks": [
+            {
+              "track_id": "4",
+              "median_error_deg": 0.428103526813544,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 0.540284968980842,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 2
+            }
+          ]
+        },
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "C00037",
+          "start": "2026-11-10 09:06:32.933",
+          "end": "2026-11-10 09:06:32.933",
+          "pulse_count": 128,
+          "example_pulse_id": "13868491",
+          "candidate_tracks": [
+            {
+              "track_id": "4",
+              "median_error_deg": 0.48452125743199304,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "12",
+              "median_error_deg": 1.1934792227238518,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 26302,
+        "1": 1870,
+        "2": 25073
+      }
+    },
+    {
+      "object_id": "O0015",
+      "target_class": "R07",
+      "class_support": 0.5884,
+      "track_id": "",
+      "link_status": "no_match",
+      "pulse_count": 42,
+      "observations": [
+        {
+          "platform_id": "104001",
+          "local_cluster_id": "C00030",
+          "start": "2026-11-10 09:08:20.004",
+          "end": "2026-11-10 09:08:20.004",
+          "pulse_count": 42,
+          "example_pulse_id": "15868761",
+          "candidate_tracks": [
+            {
+              "track_id": "2",
+              "median_error_deg": 1.5794784658303342,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            },
+            {
+              "track_id": "9",
+              "median_error_deg": 3.62369169360187,
+              "coverage": 1.0,
+              "support": 1.0,
+              "support_windows": 1
+            }
+          ]
+        }
+      ],
+      "states": {
+        "0": 20,
+        "1": 21,
+        "2": 1
+      }
+    }
+  ]
+}

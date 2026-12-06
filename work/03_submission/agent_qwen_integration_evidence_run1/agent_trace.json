@@ -1,0 +1,29 @@
+[
+  {
+    "time": "2026-12-05T06:50:03.806243+00:00",
+    "event": "plan",
+    "attempt": 1,
+    "plan": {
+      "variant": "full",
+      "policy": "balanced",
+      "state_mode": "weighted",
+      "retry_on_validation_error": true,
+      "reason": "integration mock",
+      "source": "qwen"
+    }
+  },
+  {
+    "time": "2026-12-05T06:50:49.932341+00:00",
+    "event": "completed",
+    "attempt": 1,
+    "plan": {
+      "variant": "full",
+      "policy": "balanced",
+      "state_mode": "weighted",
+      "retry_on_validation_error": true,
+      "reason": "integration mock",
+      "source": "qwen"
+    },
+    "elapsed_seconds": 46.15
+  }
+]

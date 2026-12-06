@@ -1,0 +1,11 @@
+{
+  "mode": "v2",
+  "variant": "full",
+  "association_policy": "balanced",
+  "state_mode": "weighted",
+  "input_a": "B04赛题-赛题原理理解数据V2\\testA.csv",
+  "input_b": "B04赛题-赛题原理理解数据V2\\testB.csv",
+  "model": "work\\02_algorithm\\experiments\\v2.joblib",
+  "prediction_seconds": 2.95,
+  "audit_seconds": 3.88
+}

@@ -1,0 +1,11 @@
+{
+  "mode": "p1a",
+  "variant": "full",
+  "association_policy": "balanced",
+  "state_mode": "weighted",
+  "input_a": "D:\\ProgramData\\UESTC\\Postgraduate\\wangxinbei_AIComp\\B04赛题初赛A榜测试数据\\初赛数据_A榜_A类传感器测试数据.csv",
+  "input_b": "D:\\ProgramData\\UESTC\\Postgraduate\\wangxinbei_AIComp\\B04赛题初赛A榜测试数据\\初赛数据_A榜_B类传感器测试数据.csv",
+  "model": "D:\\ProgramData\\UESTC\\Postgraduate\\wangxinbei_AIComp\\work\\03_submission\\B04_team_code_v2\\model.joblib",
+  "prediction_seconds": 70.25,
+  "audit_seconds": 67.92
+}

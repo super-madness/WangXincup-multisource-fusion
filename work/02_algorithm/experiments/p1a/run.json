@@ -1,0 +1,9 @@
+{
+  "mode": "p1a",
+  "variant": "full",
+  "input_a": "work\\01_baseline\\p1a_time_split\\validation\\A.csv",
+  "input_b": "work\\01_baseline\\p1a_time_split\\validation\\B.csv",
+  "model": "work\\02_algorithm\\experiments\\p1a-dev.joblib",
+  "prediction_seconds": 22.95,
+  "audit_seconds": 22.15
+}

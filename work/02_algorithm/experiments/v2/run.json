@@ -1,0 +1,9 @@
+{
+  "mode": "v2",
+  "variant": "full",
+  "input_a": "B04赛题-赛题原理理解数据V2\\testA.csv",
+  "input_b": "B04赛题-赛题原理理解数据V2\\testB.csv",
+  "model": "work\\02_algorithm\\experiments\\v2.joblib",
+  "prediction_seconds": 3.1,
+  "audit_seconds": 4.07
+}

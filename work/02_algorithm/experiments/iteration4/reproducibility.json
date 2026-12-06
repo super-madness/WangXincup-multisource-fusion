@@ -1,0 +1,38 @@
+{
+  "source_sha256": {
+    "02_algorithm/b04_pipeline.py": "9e68d67e66732801afcb7069e63ad8bd11bb97d9eca750e9a68538d6564ecf1c",
+    "02_algorithm/fusion_v4.py": "6cf2e0dd848787a1d6e3176db14b41a019f196b2bd00c09bb97416a33f10af5c",
+    "02_algorithm/state_v4.py": "7fc70b1cc4bf00a7a4af5e542c1b1bbb522a130aa06b0dc757900dabdce0a393",
+    "02_algorithm/run_iteration.py": "4e87e6da16ea50e515cf9b10947eae4f6a73571af380e64054a8728be333c0ae",
+    "02_algorithm/iterate_v4.py": "ee73ab9c0570d524ed55397b811920e961ac9e3db4ec1c3ceda9947a44ad2e6c",
+    "02_algorithm/diagnose_errors.py": "eb143c4d18c41a2f2c0420d761faa48efcd3bee105277097399b59544142addf",
+    "02_algorithm/test_iteration4.py": "be8bff40cf782ac23bfc8e00977ab9f55a98dc20eb416ee58e03c186ae50fca2",
+    "02_algorithm/calibrate.py": "195005c1c68f64d197b9cb97a7f624b65a66543cf8261193d3100d49ec559391",
+    "01_baseline/score_validation.py": "426c724d1aab3ff9a9d521eaef44845e32234436ae3c0ac6709f77cac5f2ac13",
+    "01_baseline/run_baseline.py": "ad7ce5f1832019d92303bf9f97d6e416b4df6ab0620e8f095002830ff4a98d84",
+    "00_data_contract/validate_results.py": "161e169a0161c4e7e26a480b055dc444bf049af908ec6f795d7c84acbbdab4ec"
+  },
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "final_state_training_observations": 5332490,
+  "final_state_training_samples": 534544,
+  "training_before": "2026-11-10 09:06:10",
+  "state_group_cross_fitting": {
+    "splits": 3,
+    "group": "40-second blocks within the outer training period",
+    "truth_target_id_used_in_features": false
+  },
+  "regression_tests": {
+    "command": "python -B -X utf8 work/02_algorithm/test_iteration4.py",
+    "passed": 7,
+    "failures": 0
+  },
+  "official_submission_performed": false
+}

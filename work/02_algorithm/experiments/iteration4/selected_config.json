@@ -1,0 +1,17 @@
+{
+  "policy": "balanced",
+  "state_mode": "aligned",
+  "fusion_mode": "legacy",
+  "state_candidate": "multiscale_prior",
+  "state_one_weight": 3.0,
+  "selected_on": [
+    "block_0400",
+    "block_0500"
+  ],
+  "eligible_candidates": [
+    "multiscale_prior_w3.0"
+  ],
+  "criterion": "Per-block non-regression in accuracy, macro F1 and state-1 precision/recall; highest mean macro F1",
+  "official_score_estimated": false,
+  "historical_holdout_used_for_selection": false
+}
