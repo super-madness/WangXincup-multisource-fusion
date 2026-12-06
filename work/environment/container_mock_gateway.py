@@ -27,7 +27,7 @@ class Handler(BaseHTTPRequestHandler):
         if not valid:
             self.send_error(400, 'Fixture request mismatch')
             return
-        plan = dict(variant='full', policy='balanced', state_mode='weighted',
+        plan = dict(variant='full', policy='balanced', state_mode=os.environ.get('B04_FIXTURE_STATE_MODE','weighted'),
                     retry_on_validation_error=True, reason='LOCAL MOCK; NOT REAL QWEN')
         result = {'choices': [{'message': {'content': json.dumps(plan)}}]}
         payload = json.dumps(result).encode()

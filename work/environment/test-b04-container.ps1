@@ -1,9 +1,11 @@
 param(
     [ValidateSet('V2','P1AValidation','P1ATest')][string]$Dataset = 'V2',
+    [ValidateSet('v4','v5')][string]$PackageVersion = 'v4',
     [switch]$MockGateway,
     [switch]$SkipBuild
 )
 $ErrorActionPreference = 'Stop'
+if ($PackageVersion -eq 'v5' -and $Dataset -eq 'V2') { throw 'v5 is frozen for P1A; use P1ATest for release verification.' }
 $repo = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
 $dockerCandidates = @(
     (Join-Path $env:LOCALAPPDATA 'Programs/DockerDesktop/resources/bin/docker.exe'),
@@ -19,10 +21,10 @@ $runRoot = Join-Path $PSScriptRoot ('runs/' + (Get-Date -Format 'yyyyMMdd-HHmmss
 if (Test-Path -LiteralPath $runRoot) { throw 'Run directory already exists.' }
 New-Item -ItemType Directory -Path $runRoot | Out-Null
 $output = New-Item -ItemType Directory -Path (Join-Path $runRoot 'output')
-$zip = Join-Path $repo 'work/03_submission/抗扰智构_code_v4.zip'
+$zip = Join-Path $repo "work/03_submission/抗扰智构_code_$PackageVersion.zip"
 $expanded = Join-Path $runRoot 'build'
-$package = Join-Path $expanded '抗扰智构_code_v4'
-$imageTag = 'b04-fusion:v4-local'
+$package = Join-Path $expanded "抗扰智构_code_$PackageVersion"
+$imageTag = "b04-fusion:$PackageVersion-local"
 & $dockerExe version 2>&1 | Tee-Object -FilePath (Join-Path $runRoot 'docker-version.log')
 $zipHash = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash
 if ($SkipBuild) {
@@ -54,6 +56,7 @@ $llmReady = (-not $MockGateway) -and $env:LLM_BASE_URL -and $env:LLM_API_KEY -an
 if ($MockGateway) {
     $fixture = Join-Path $PSScriptRoot 'container_mock_gateway.py'
     $dockerArgs += @('--mount',"type=bind,source=$fixture,target=/checks/mock_gateway.py,readonly",'--entrypoint','python')
+    if ($PackageVersion -eq 'v5') { $dockerArgs += @('--env','B04_FIXTURE_STATE_MODE=aligned') }
     Write-Output 'Testing a localhost mock gateway; no real Qwen inference.'
 } elseif ($llmReady) {
     foreach ($key in @('LLM_BASE_URL','LLM_API_KEY','LLM_MODEL','LLM_USE_JSON_SCHEMA','LLM_ENABLE_THINKING')) {
@@ -72,7 +75,7 @@ if ($MockGateway) {
 & $dockerExe @dockerArgs 2>&1 | Tee-Object -FilePath (Join-Path $runRoot 'container.log')
 $runExit = $LASTEXITCODE
 $manifest = @{
-    dataset=$Dataset; exit_code=$runExit; llm_configured=[bool]$llmReady; mock_gateway=[bool]$MockGateway
+    dataset=$Dataset; package_version=$PackageVersion; exit_code=$runExit; llm_configured=[bool]$llmReady; mock_gateway=[bool]$MockGateway
     code_zip_sha256=$zipHash
     image_id=(& $dockerExe image inspect $imageTag --format '{{.Id}}')
     purpose='Runtime, mounts, dependencies and result-contract verification; not independent accuracy evaluation.'
