@@ -1,0 +1,35 @@
+{
+  "folds": {
+    "block_0300": [
+      "2026-11-10 09:03:00",
+      "2026-11-10 09:04:00"
+    ],
+    "block_0400": [
+      "2026-11-10 09:04:00",
+      "2026-11-10 09:05:00"
+    ],
+    "block_0500": [
+      "2026-11-10 09:05:00",
+      "2026-11-10 09:06:10"
+    ]
+  },
+  "training": "all rows strictly before cutoff; no 40-second temporal subsampling",
+  "validation": "A and B restricted to [cutoff,end); truth removed before features",
+  "fit_sampling": "seed42; at most30000 per class/state stratum; all rows supply state context",
+  "state_weights": [
+    1.5,
+    3.0,
+    5.0
+  ],
+  "fusion_candidates": [
+    "legacy",
+    "chain_split",
+    "chain_profile"
+  ],
+  "reference_state": "multiscale_w3.0",
+  "fusion_selection": "Each block: local/fusion/link F1 and class macro F1 >= legacy -0.005. Max mean of these four; retain legacy unless gain >0.001.",
+  "state_selection": "Each block: accuracy and macro F1 >= reference -0.005; state1 precision/recall >= reference -0.02. Highest mean macro F1; retain reference unless gain >0.001.",
+  "historical_holdout": ">=09:06:10; evaluate only after config freeze; already used in previous iterations, not an independent blind test",
+  "shared_target_instances": true,
+  "official_score_estimated": false
+}
