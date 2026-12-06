@@ -1,0 +1,19 @@
+{
+  "stage": 2,
+  "reason": "Development block_0500 showed severe false splits of one target into several predicted classes; first-stage candidates failed robustness constraints.",
+  "diagnostic_data": "block_0500 only; historical final holdout not inspected",
+  "candidates": [
+    "chain_geo",
+    "chain_geo_strict"
+  ],
+  "geometry_thresholds_deg": [
+    0.25,
+    0.5
+  ],
+  "minimum_shared_windows": 3,
+  "minimum_pulses_per_child_window": 8,
+  "minimum_sign_consistency": 0.75,
+  "selection_criteria": "unchanged from protocol.json; same three rolling blocks",
+  "adaptive_development": true,
+  "independent_blind_test": false
+}

@@ -132,10 +132,12 @@ def run_fold(name):
 
 
 def select():
+    from refine_v5 import REFINEMENTS
+    methods = (*FUSIONS, *REFINEMENTS)
     reports = {name: json.loads((OUT/name/'metrics.json').read_text(encoding='utf-8')) for name in FOLDS}
     def object_vector(trial):
         return np.array([trial['local']['f1'],trial['fusion']['f1'],trial['association']['f1'],trial['class']['macro_f1']])
-    fusion_eligible = [m for m in FUSIONS if all(np.all(object_vector(r['fusion'][m]) >= object_vector(r['fusion']['legacy'])-.005) for r in reports.values())]
+    fusion_eligible = [m for m in methods if all(np.all(object_vector(r['fusion'][m]) >= object_vector(r['fusion']['legacy'])-.005) for r in reports.values())]
     object_score = lambda m: float(np.mean([object_vector(r['fusion'][m]).mean() for r in reports.values()]))
     fusion = max(fusion_eligible, key=object_score)
     if object_score(fusion) - object_score('legacy') <= .001:
@@ -155,9 +157,10 @@ def select():
     config = {'variant':'full','policy':'balanced','state_mode':'aligned','fusion_mode':fusion,
               'state_candidate':mode, 'state_one_weight':float(weight), 'selected_on': list(FOLDS),
               'fusion_eligible':fusion_eligible, 'state_eligible':state_eligible,
-              'fusion_proxy_mean':{m:object_score(m) for m in FUSIONS},
+              'fusion_proxy_mean':{m:object_score(m) for m in methods},
               'state_macro_mean':{m:state_score(m) for m in names},
               'protocol_sha256':sha256(OUT/'protocol.json'), 'official_score_estimated':False,
+              'refinement_protocol_sha256':sha256(OUT/'refinement_protocol.json'),
               'historical_holdout_used_for_selection':False}
     save_json(OUT/'selected_config.json', config)
     print('FROZEN', config, flush=True)

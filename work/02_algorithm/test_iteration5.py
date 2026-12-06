@@ -2,7 +2,7 @@
 import unittest
 import numpy as np
 import pandas as pd
-from b04_pipeline import describe_chains, link_local, segment_observations
+from b04_pipeline import Segment, describe_chains, link_local, segment_observations
 from fusion_v5 import split_chains, assign_waveform_tracks
 from state_v5 import extended_features
 from test_iteration4 import chain
@@ -30,6 +30,23 @@ class ChainSplitTests(unittest.TestCase):
     def test_uncertain_waveforms_do_not_force_a_split(self):
         weak=np.full_like(self.prob,.5)
         self.assertEqual(len(split_chains(self.obs,weak,self.chains,{},self.labels,'p1a')),len(self.chains))
+
+    def test_waveform_disagreement_without_geometry_keeps_original_chain(self):
+        obs=self.obs.copy(); obs['time']=np.arange(400)/100
+        mixed=self.mixed_windows(obs)
+        result=split_chains(obs,self.prob,mixed,{},self.labels,'p1a',minimum_separation=.25)
+        self.assertEqual(len(result),1)
+
+    def mixed_windows(self, obs):
+        segments=[Segment(rows,float(np.median(obs.time.iloc[rows])),0.,120.,25.)
+                  for rows in np.array_split(np.arange(len(obs)),8)]
+        return describe_chains([('p1',9,segments)],self.prob,self.labels,{},'p1a')
+
+    def test_persistent_distinct_bearings_allow_split_across_north(self):
+        obs=self.obs.copy();obs['time']=np.arange(400)/100;obs['doa']=np.tile([359.5,.5],200)
+        result=split_chains(obs,self.prob,self.mixed_windows(obs),{},self.labels,'p1a',minimum_separation=.25)
+        self.assertEqual(len(result),2)
+        np.testing.assert_array_equal(np.sort(np.concatenate([c['rows'] for c in result])),np.arange(400))
 
     def test_truth_columns_cannot_affect_split_or_features(self):
         poisoned=self.obs.assign(target_id='wrong',target_class='wrong',target_state='wrong')

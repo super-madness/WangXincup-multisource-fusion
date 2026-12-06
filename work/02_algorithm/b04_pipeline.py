@@ -368,14 +368,15 @@ def predict(data, tracks, models, mode, variant="full", policy="initial", state_
     if segmentation != "legacy":
         fusion_mode = fusion_mode.removeprefix(segmentation + "_")
     probability, descriptions = prepared if prepared is not None else prepare_observations(data, tracks, category, mode, segmentation)
-    if fusion_mode in ('chain_split', 'chain_profile'):
+    if fusion_mode in ('chain_split', 'chain_profile', 'chain_geo', 'chain_geo_strict'):
         from fusion_v5 import split_chains
-        descriptions = split_chains(data, probability, descriptions, tracks, category.classes_, mode)
+        descriptions = split_chains(data, probability, descriptions, tracks, category.classes_, mode,
+                                    minimum_separation={'chain_geo': .25, 'chain_geo_strict': .5}.get(fusion_mode))
     objects = assign_objects(descriptions, variant, policy)
     if fusion_mode == 'chain_profile' and variant != 'local':
         from fusion_v5 import assign_waveform_tracks
         objects = assign_waveform_tracks(descriptions)
-    elif fusion_mode not in ('legacy', 'chain_split') and variant != "local":
+    elif fusion_mode not in ('legacy', 'chain_split', 'chain_geo', 'chain_geo_strict') and variant != "local":
         from fusion_v4 import assign_joint, guard_existing
         if fusion_mode == "guarded":
             objects = guard_existing(descriptions, objects)

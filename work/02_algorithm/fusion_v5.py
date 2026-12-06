@@ -4,7 +4,24 @@ from collections import defaultdict
 import numpy as np
 
 
-def split_chains(data, probability, descriptions, tracks, labels, mode, minimum_share=.12):
+def distinct_bearings(parts, minimum_separation):
+    """Require repeated independent geometric evidence before waveform splitting."""
+    from b04_pipeline import angle_delta, WINDOW
+    windows = [{int(s.time // WINDOW): s.angle for s in segments if len(s.rows) >= 8}
+               for _, _, segments in parts]
+    for i, first in enumerate(windows):
+        for second in windows[i+1:]:
+            shared = sorted(first.keys() & second.keys())
+            if len(shared) < 3:
+                return False
+            delta = np.array([angle_delta(first[k], second[k]) for k in shared])
+            if np.median(np.abs(delta)) < minimum_separation or max(np.mean(delta > 0), np.mean(delta < 0)) < .75:
+                return False
+    return True
+
+
+def split_chains(data, probability, descriptions, tracks, labels, mode, minimum_share=.12,
+                 minimum_separation=None):
     """Split a complete chain only when multiple waveform classes have support.
 
     Unlike per-window class splitting this preserves the original long time chain.
@@ -28,6 +45,7 @@ def split_chains(data, probability, descriptions, tracks, labels, mode, minimum_
             continue
         membership = eligible[probability[rows][:, eligible].argmax(axis=1)]
         mapping[rows] = membership
+        proposed = []
         for label in eligible:
             parts = []
             for segment in chain['segments']:
@@ -38,7 +56,11 @@ def split_chains(data, probability, descriptions, tracks, labels, mode, minimum_
                 angle = np.rad2deg(np.arctan2(np.sin(rad).mean(), np.cos(rad).mean())) % 360
                 parts.append(Segment(subset, float(np.median(times[subset])), float(angle),
                                      float(lon[subset].mean()), float(lat[subset].mean())))
-            result.append((chain['platform'], chain['band'], parts))
+            proposed.append((chain['platform'], chain['band'], parts))
+        if minimum_separation is None or distinct_bearings(proposed, minimum_separation):
+            result.extend(proposed)
+        else:
+            result.append((chain['platform'], chain['band'], chain['segments']))
     return describe_chains(result, probability, labels, tracks, mode)
 
 
