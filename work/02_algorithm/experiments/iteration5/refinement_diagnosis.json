@@ -1,0 +1,46 @@
+{
+  "source": "development block_0500 observations and training-only fold model; no final holdout predictions",
+  "finding": "Pure or nearly pure targets were split because predicted class changed without persistent bearing separation.",
+  "examples": [
+    {
+      "chain": "C00025",
+      "pulses": 454015,
+      "largest_true_target_pulses": 453338,
+      "split_predictions": [
+        "R01",
+        "R02"
+      ],
+      "median_separation_deg": 0.062,
+      "sign_consistency": 0.663,
+      "shared_windows": 89
+    },
+    {
+      "chain": "C00030",
+      "pulses": 164224,
+      "largest_true_target_pulses": 164224,
+      "split_predictions": [
+        "R03",
+        "R04"
+      ],
+      "median_separation_deg": 0.08,
+      "sign_consistency": 0.587,
+      "shared_windows": 138
+    },
+    {
+      "chain": "C00009",
+      "pulses": 126417,
+      "top_two_true_target_counts": [
+        68131,
+        58286
+      ],
+      "split_predictions": [
+        "R07",
+        "R08"
+      ],
+      "median_separation_deg": 1.502,
+      "sign_consistency": 0.921,
+      "shared_windows": 140
+    }
+  ],
+  "use": "Development diagnosis only; target IDs/truth are not input features or inference rules."
+}
