@@ -1,0 +1,25 @@
+{
+  "source_commit": "fde9324c47a69aafc2c285717cb9de15c4577d94",
+  "model_sha256": "c903a02ddaf6f5a3cd78a9f68182e0d5ae225f0e192d8932ca950ebe872be3ab",
+  "files": {
+    ".dockerignore": "edfd5e44c91318bb82c0b96ef73125df3277c8da1c56027fb6ceaea4ef559543",
+    "config/pipeline.json": "258a995eda81a067504f6d3e875676d5a955b56cb54b984fc5054c46aad6ba36",
+    "config/training.json": "b5295079a1fe03a70e3ecd72d6c544d8604b5e4a4a532f5a419e63a233ae73ad",
+    "Dockerfile": "d97bdecaeca277c0e6a5d4cdcd727a62b34fa018d76935dba79df7b6feff9d5d",
+    "model.joblib": "c903a02ddaf6f5a3cd78a9f68182e0d5ae225f0e192d8932ca950ebe872be3ab",
+    "output/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "README.md": "061b1a35b238dab032597f466ff70ab1d9e504b57c167e4d89f604b915221dfe",
+    "requirements.txt": "ef111ccaf44226101a0486f20842e4c3f8c674f8b19728cc1cfe22ef8787482c",
+    "run.sh": "49b0a07872fdf3d4c41cfebc42999a9913b81f1d826b92083464f3bd976277b7",
+    "src/agent_runner.py": "b01c971f55f1cab55e287a0b24a96e09b8d8b2433af74f558246fd348e460530",
+    "src/b04_pipeline.py": "98eabf26978b716477fbb2f263b69ab18b6cc512996d0ff1640f44f63c863f86",
+    "src/fusion_v4.py": "6cf2e0dd848787a1d6e3176db14b41a019f196b2bd00c09bb97416a33f10af5c",
+    "src/fusion_v5.py": "76a19719009f3f30701b41f1142e3f89bfeeee306f5871c6cea892cfab18beb8",
+    "src/main.py": "a9da2d19900ad2a219c227fcc63bb6e5c4ad674701d034c29f5bb95ddd96afa2",
+    "src/qwen_agent.py": "c18dea2fdd671a4d0cf9cd34e1bb5b6e859a26725fe8697c8b2add7c1cee7b0f",
+    "src/run_iteration.py": "4e87e6da16ea50e515cf9b10947eae4f6a73571af380e64054a8728be333c0ae",
+    "src/state_v4.py": "7fc70b1cc4bf00a7a4af5e542c1b1bbb522a130aa06b0dc757900dabdce0a393",
+    "src/state_v5.py": "17ab48490b2acd1d589d67df029f662c6b5dd13bc881a880c9a12da0eabc2dff",
+    "src/validate_results.py": "161e169a0161c4e7e26a480b055dc444bf049af908ec6f795d7c84acbbdab4ec"
+  }
+}

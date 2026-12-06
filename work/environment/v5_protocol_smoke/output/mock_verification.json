@@ -1,0 +1,11 @@
+{
+  "real_llm": false,
+  "transport": "localhost HTTP fixture inside container",
+  "exit_code": 0,
+  "requests": [
+    {
+      "path": "/v1/chat/completions",
+      "valid_protocol": true
+    }
+  ]
+}

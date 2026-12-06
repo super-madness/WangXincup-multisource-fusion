@@ -1,0 +1,79 @@
+{
+  "full_p1a_test": {
+    "code_zip_sha256": "9756875FC93283C3BFAFAE0DBE2E219F75B93B3C8ADF43C9B793E00AEBDE8449",
+    "dataset": "P1ATest",
+    "output_dir": "D:\\ProgramData\\UESTC\\Postgraduate\\wangxinbei_AIComp\\work\\environment\\runs\\20261206-130422-P1ATest\\output",
+    "exit_code": 0,
+    "image_id": "sha256:94370ec35cd113bbb18247ff2a7f64c97413c0d515223ae2142257b9f494fabb",
+    "package_version": "v5",
+    "mock_gateway": false,
+    "purpose": "Runtime, mounts, dependencies and result-contract verification; not independent accuracy evaluation.",
+    "llm_configured": false
+  },
+  "full_p1a_run": {
+    "mode": "p1a",
+    "variant": "full",
+    "association_policy": "balanced",
+    "state_mode": "aligned",
+    "filename_style": "platform",
+    "fusion_mode": "legacy",
+    "input_a": "/input/初赛数据_A榜_A类传感器测试数据.csv",
+    "input_b": "/input/初赛数据_A榜_B类传感器测试数据.csv",
+    "model": "/app/program/solution/model.joblib",
+    "prediction_seconds": 166.63,
+    "audit_seconds": 93.72
+  },
+  "full_validation_log": "输入脉冲 8,600,592，已覆盖 8,600,592，融合对象 14，输入航迹 16，关联结果 14 行。\n校验通过。\n",
+  "full_pulses": 8600592,
+  "objects": 14,
+  "matched_objects": 8,
+  "unmatched_objects": 6,
+  "base_image_digest": "sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604",
+  "container_python": "3.14.10",
+  "container_primary_dependencies": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "threadpoolctl": "3.8.0",
+    "joblib": "1.6.0"
+  },
+  "protocol_smoke": {
+    "purpose": {
+      "purpose": "HTTP structured-plan and frozen-tool integration smoke test only",
+      "input_a_rows": 50000,
+      "input_a_source": "B04赛题初赛A榜测试数据\\初赛数据_A榜_A类传感器测试数据.csv",
+      "official_score_estimated": false,
+      "real_llm": false
+    },
+    "verification": {
+      "real_llm": false,
+      "transport": "localhost HTTP fixture inside container",
+      "exit_code": 0,
+      "requests": [
+        {
+          "path": "/v1/chat/completions",
+          "valid_protocol": true
+        }
+      ]
+    },
+    "run": {
+      "mode": "p1a",
+      "variant": "full",
+      "association_policy": "balanced",
+      "state_mode": "aligned",
+      "filename_style": "platform",
+      "fusion_mode": "legacy",
+      "input_a": "/input/A.csv",
+      "input_b": "/input/B.csv",
+      "model": "/app/program/solution/model.joblib",
+      "prediction_seconds": 0.82,
+      "audit_seconds": 0.59
+    },
+    "validation_log": "输入脉冲 50,000，已覆盖 50,000，融合对象 7，输入航迹 16，关联结果 7 行。\n校验通过。\n"
+  },
+  "host_container_csv_match": true,
+  "comparison_record": "work/04_report/v5_container_output_comparison.json",
+  "real_qwen_verified": false,
+  "official_upload_performed": false
+}

@@ -1,0 +1,26 @@
+{
+  "source_commit": "fde9324c47a69aafc2c285717cb9de15c4577d94",
+  "official_upload_performed": false,
+  "artifacts": {
+    "work/03_submission/抗扰智构_P1A_test_results_v5.zip": {
+      "sha256": "a79ec48eed0be7f7990f6f589230d36b304e0950124ce84f83251e761fe46243",
+      "bytes": 32100429
+    },
+    "work/03_submission/抗扰智构_code_v5.zip": {
+      "sha256": "9756875fc93283c3bfafae0dbe2e219f75b93b3c8adf43c9b793e00aebde8449",
+      "bytes": 1796195
+    },
+    "work/02_algorithm/experiments/iteration5/final/model.joblib": {
+      "sha256": "c903a02ddaf6f5a3cd78a9f68182e0d5ae225f0e192d8932ca950ebe872be3ab",
+      "bytes": 1762166
+    },
+    "work/02_algorithm/experiments/iteration5/selected_config.json": {
+      "sha256": "258a995eda81a067504f6d3e875676d5a955b56cb54b984fc5054c46aad6ba36",
+      "bytes": 1309
+    }
+  },
+  "csv_sha256": {
+    "object_track_links.csv": "bf3b474a7293cc1ef0e7e210c10621a298a5334900101de2f199f9cf2fa87875",
+    "pulse_predictions.csv": "7d0a29f4dc6e77c68c2c2f0b2b618f52d563fe3f881512630e3842630a41ed3b"
+  }
+}

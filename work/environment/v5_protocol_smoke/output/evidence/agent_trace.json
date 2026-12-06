@@ -1,0 +1,42 @@
+[
+  {
+    "time": "2026-12-06T05:08:18.291234+00:00",
+    "event": "plan",
+    "attempt": 1,
+    "plan": {
+      "variant": "full",
+      "policy": "balanced",
+      "state_mode": "aligned",
+      "retry_on_validation_error": true,
+      "reason": "LOCAL MOCK; NOT REAL QWEN",
+      "source": "qwen"
+    }
+  },
+  {
+    "time": "2026-12-06T05:08:18.295018+00:00",
+    "event": "tools_started",
+    "attempt": 1,
+    "plan": {
+      "variant": "full",
+      "policy": "balanced",
+      "state_mode": "aligned",
+      "retry_on_validation_error": true,
+      "reason": "LOCAL MOCK; NOT REAL QWEN",
+      "source": "qwen"
+    },
+    "fusion_mode": "legacy"
+  },
+  {
+    "time": "2026-12-06T05:08:19.798838+00:00",
+    "event": "completed",
+    "attempt": 1,
+    "plan": {
+      "variant": "full",
+      "policy": "balanced",
+      "state_mode": "aligned",
+      "retry_on_validation_error": true,
+      "reason": "LOCAL MOCK; NOT REAL QWEN",
+      "source": "qwen"
+    }
+  }
+]

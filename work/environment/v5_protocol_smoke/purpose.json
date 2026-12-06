@@ -1,0 +1,7 @@
+{
+  "purpose": "HTTP structured-plan and frozen-tool integration smoke test only",
+  "input_a_rows": 50000,
+  "input_a_source": "B04赛题初赛A榜测试数据\\初赛数据_A榜_A类传感器测试数据.csv",
+  "official_score_estimated": false,
+  "real_llm": false
+}

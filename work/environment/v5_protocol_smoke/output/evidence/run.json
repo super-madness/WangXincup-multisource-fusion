@@ -1,0 +1,13 @@
+{
+  "mode": "p1a",
+  "variant": "full",
+  "association_policy": "balanced",
+  "state_mode": "aligned",
+  "filename_style": "platform",
+  "fusion_mode": "legacy",
+  "input_a": "/input/A.csv",
+  "input_b": "/input/B.csv",
+  "model": "/app/program/solution/model.joblib",
+  "prediction_seconds": 0.82,
+  "audit_seconds": 0.59
+}

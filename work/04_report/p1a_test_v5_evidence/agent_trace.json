@@ -1,0 +1,42 @@
+[
+  {
+    "time": "2026-12-06T05:04:07.935978+00:00",
+    "event": "fallback_plan",
+    "plan": {
+      "variant": "full",
+      "policy": "balanced",
+      "state_mode": "aligned",
+      "retry_on_validation_error": true,
+      "reason": "本地安全默认计划",
+      "source": "fallback"
+    },
+    "reason": "LLM 环境变量未完整注入"
+  },
+  {
+    "time": "2026-12-06T05:04:07.936458+00:00",
+    "event": "tools_started",
+    "attempt": 1,
+    "plan": {
+      "variant": "full",
+      "policy": "balanced",
+      "state_mode": "aligned",
+      "retry_on_validation_error": true,
+      "reason": "本地安全默认计划",
+      "source": "fallback"
+    },
+    "fusion_mode": "legacy"
+  },
+  {
+    "time": "2026-12-06T05:08:41.272151+00:00",
+    "event": "completed",
+    "attempt": 1,
+    "plan": {
+      "variant": "full",
+      "policy": "balanced",
+      "state_mode": "aligned",
+      "retry_on_validation_error": true,
+      "reason": "本地安全默认计划",
+      "source": "fallback"
+    }
+  }
+]
