@@ -90,9 +90,10 @@ def run(input_a, input_b, model_path, out, variant="full", policy="initial", sta
         links.to_csv(link_file, index=False)
         state_counts = pulses.groupby(["object_id", "target_state"]).size()
         for record in evidence:
-            record["states"] = {
-                str(state): int(count) for state, count in state_counts.loc[record["object_id"]].items()
-            }
+            if "object_id" in record:
+                record["states"] = {
+                    str(state): int(count) for state, count in state_counts.loc[record["object_id"]].items()
+                }
         del pulses, links
         elapsed = perf_counter() - started
         log = audit(input_a, input_b, pulse_file, link_file, filename_style)
@@ -100,7 +101,12 @@ def run(input_a, input_b, model_path, out, variant="full", policy="initial", sta
         (stage / "object_evidence.json").write_text(json.dumps({
             "scenario_id": scope[0], "data_version": scope[1], "objects": evidence,
         }, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
-        (stage / "evidence_summary.md").write_text(report_markdown(scope, evidence), encoding="utf-8")
+        try:
+            (stage / "evidence_summary.md").write_text(report_markdown(scope, evidence), encoding="utf-8")
+        except (KeyError, TypeError, ValueError):
+            (stage / "evidence_summary.md").write_text(
+                f"# B04 对象与关联证据摘要\n\n场景 `{scope[0]}`，数据版本 `{scope[1]}`。"
+                f"生成 {len(evidence)} 条对象证据记录。\n", encoding="utf-8")
         (stage / "run.json").write_text(json.dumps({
             "mode": mode, "variant": variant, "association_policy": policy, "state_mode": state_mode,
             "filename_style": filename_style,

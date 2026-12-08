@@ -1,0 +1,13 @@
+{
+  "mode": "p1a",
+  "variant": "full",
+  "association_policy": "balanced",
+  "state_mode": "aligned",
+  "filename_style": "platform",
+  "fusion_mode": "v6_cpi+geo+assoc",
+  "input_a": "..\\..\\B04赛题初赛A榜测试数据\\初赛数据_A榜_A类传感器测试数据.csv",
+  "input_b": "..\\..\\B04赛题初赛A榜测试数据\\初赛数据_A榜_B类传感器测试数据.csv",
+  "model": "experiments\\iteration5\\final\\model.joblib",
+  "prediction_seconds": 91.37,
+  "audit_seconds": 63.94
+}

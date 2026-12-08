@@ -46,6 +46,8 @@ def load_a(path, mode, training=False):
     longitude = "sensor_lontitude" if "sensor_lontitude" in header else "sensor_longitude"
     columns = [*KEYS, "platform_id", "datetime", "toa", "doa", *WAVEFORM,
                longitude, "sensor_latitude"]
+    if "sensor_height" in header:
+        columns.append("sensor_height")
     identifiers = [*KEYS, "platform_id", "datetime"]
     if training:
         columns += ["target_id", "target_class", "target_state"]
@@ -166,10 +168,12 @@ def load_tracks(path, scope, mode):
     lon = next(name for name in ("target_lontitude", "target_longitude", "lontitude") if name in header)
     lat = "target_latitude" if "target_latitude" in header else "latitude"
     fields = [*KEYS[:2], "track_id", "datetime", lon, lat]
+    if "target_height" in header:
+        fields.append("target_height")
     tracks = pd.read_csv(path, usecols=fields, dtype=dict.fromkeys(fields[:4], str))
     if not tracks[KEYS[:2]].eq(scope).all().all():
         raise ValueError("A/B 的场景或版本不匹配。")
-    tracks = tracks.rename(columns={lon: "lon", lat: "lat"})
+    tracks = tracks.rename(columns={lon: "lon", lat: "lat", **({"target_height": "height"} if "target_height" in header else {})})
     if mode == "p1a":
         tracks["time"] = parse_time(tracks.datetime, mode)
         tracks = tracks.sort_values("time")
@@ -379,6 +383,9 @@ def predict(data, tracks, models, mode, variant="full", policy="initial", state_
     elif fusion_mode == 'chain_profile' and variant != 'local':
         from fusion_v5 import assign_waveform_tracks
         objects = assign_waveform_tracks(descriptions)
+    elif fusion_mode.startswith('v6_'):
+        from fusion_v6 import predict_v6
+        return predict_v6(data, tracks, models, fusion_mode[3:])
     elif fusion_mode not in ('legacy', 'chain_split', 'chain_geo', 'chain_geo_strict') and variant != "local":
         from fusion_v4 import assign_joint, guard_existing
         if fusion_mode == "guarded":
